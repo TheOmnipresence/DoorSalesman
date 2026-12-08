@@ -15,7 +15,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="DoorSalesman"
-config/version="0.0.2"
+config/version="0.0.4"
 config/tags=PackedStringArray("omnipresence_studio")
 run/main_scene="uid://du8hq4i6oq33p"
 config/use_custom_user_dir=true
